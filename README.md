@@ -3,7 +3,7 @@
 **Independent Open-Source Researcher**  
 *Deterministic Systems · Local-First Infrastructure · White-Box Security*
 
-I build executable research infrastructure to explore deterministic vector state coordination over continuous vector spaces.
+I build executable research infrastructure to explore deterministic state organization over continuous vector spaces.
 
 ---
 
