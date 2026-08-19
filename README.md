@@ -1,7 +1,7 @@
 # AlexusPacicus
 
 **Independent Open-Source Researcher**  
-*Deterministic Systems · Local-First Infrastructure · White-Box Security*
+*Deterministic Systems · Local-First Infrastructure · White-Box*
 
 I build executable research infrastructure to explore deterministic state organization over continuous vector spaces.
 
