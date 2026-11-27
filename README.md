@@ -28,4 +28,4 @@ Earlier work: [Traianus](https://github.com/AlexusPacicus/Traianus) · [Triarii-
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/alexis-zapico/) · alexis.zapfer@gmail.com
+[ORCID](https://orcid.org/0009-0008-2133-636X) · [LinkedIn](https://www.linkedin.com/in/alexis-zapico/) · alexis.zapfer@gmail.com
